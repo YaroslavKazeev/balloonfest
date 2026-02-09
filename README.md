@@ -1,4 +1,4 @@
-# Flying Distances Calculator
+# Balloon Festival Management System
 
 A Python implementation for managing pilot teams in an international hot air balloon festival. This application tracks balloon status, calculates dynamic wind speeds, and manages balloon stability for competitive inspections.
 
@@ -88,3 +88,7 @@ The application processes commands in the following format:
 - `BalloonDescended <timestamp> <balloonName>`
 - `SetWindSpeed <timestamp> <altitude> <windSpeed>`
 - `InspectBalloons <timestamp>`
+
+## Sample Case
+
+See the full sample input, expected output, and walkthrough in [sample-case.md](sample-case.md).
